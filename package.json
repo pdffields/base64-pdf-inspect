@@ -1,0 +1,22 @@
+{
+  "name": "base64-pdf-inspect",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to decode Base64, Base64url, and data-URI PDF strings and verify %PDF header, %%EOF trailer, page count, and SHA-256 hash offline.",
+  "type": "module",
+  "bin": {
+    "base64-pdf-inspect": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/base64-to-pdf",
+  "keywords": [
+    "base64",
+    "pdf",
+    "decode",
+    "api",
+    "inspector",
+    "cli"
+  ]
+}
